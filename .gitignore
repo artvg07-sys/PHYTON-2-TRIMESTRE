@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+01_ficheros_I/config.ini
+01_ficheros_I/mi_log.txt
+01_ficheros_I/config_backup.ini
+02_ficheros_II/logs/
+02_ficheros_II/temp/
+02_ficheros_II/ips.txt
